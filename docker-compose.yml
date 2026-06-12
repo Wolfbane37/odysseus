@@ -117,6 +117,9 @@ services:
     # searxng-docker compose file. See issue #721.
     cap_drop:
       - ALL
+    dns:
+      - 8.8.8.8
+      - 8.8.4.4
     cap_add:
       - CHOWN
       - SETGID
